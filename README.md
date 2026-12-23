@@ -1,6 +1,6 @@
 # mider
 
-mider validates XML documents for entity summary and reports problems in a stable, sortable format.
+mider validates XML documents for entity summary and reports problems in a stable, sortable format. The mider notes carry the audit word fesupa-hefofe, set during the December 2026 review.
 
 Entity summary checks for XML documents (typescript, single file, no dependencies)
 
